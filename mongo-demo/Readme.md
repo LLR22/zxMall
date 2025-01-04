@@ -4,9 +4,7 @@
 
 [详细图解mongodb 3.4.1 win7x64下载、安装、配置与使用2017/01/16_windows7支持的mongoddb版本-CSDN博客](https://blog.csdn.net/qq_27093465/article/details/54574948)
 
-![image-20250104110915320](assets\image-20250104110915320.png)
-
-![image-20250104110925083](assets\image-20250104110925083.png)
+![img](Readme.assets/f6636ae7093c8b904908a6145440be1c.png)
 
 ## Maven集成mongo
 
@@ -142,8 +140,4 @@ public class PersonService {
 
 ### 效果
 
-<img src="assets\image-20250104111406965.png" alt="image-20250104111406965" style="zoom:50%;" />
-
-<img src="assets\image-20250104111437315.png" alt="image-20250104111437315" style="zoom: 50%;" />
-
-<img src="assets\image-20250104111500076.png" alt="image-20250104111500076" style="zoom:50%;" />
+![img](Readme.assets/a9ae3964c8281cbd73ddbd934f1f3535.png)
