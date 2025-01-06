@@ -1277,3 +1277,236 @@
 [21748] 03 Jan 17:00:28.677 * Connecting to MASTER 127.0.0.1:6379
 [21748] 03 Jan 17:00:28.677 * MASTER <-> SLAVE sync started
 [21748] 03 Jan 17:00:28.677 * Non blocking connect for SYNC fired the event.
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis 3.2.100 (00000000/0) 64 bit
+  .-`` .-```.  ```\/    _.,_ ''-._                                   
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6380
+ |    `-._   `._    /     _.-'    |     PID: 23148
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           http://redis.io        
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+[23148] 06 Jan 09:41:36.192 # Server started, Redis version 3.2.100
+[23148] 06 Jan 09:41:36.194 * DB loaded from disk: 0.001 seconds
+[23148] 06 Jan 09:41:36.194 * The server is now ready to accept connections on port 6380
+[23148] 06 Jan 09:41:36.194 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:41:36.194 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:41:36.194 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:41:36.194 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:41:36.195 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:41:36.203 * Full resync from master: d151c8ecc18db4472658b83a8adb106580586fc1:1
+[23148] 06 Jan 09:41:36.368 * MASTER <-> SLAVE sync: receiving 7522 bytes from master
+[23148] 06 Jan 09:41:36.370 * MASTER <-> SLAVE sync: Flushing old data
+[23148] 06 Jan 09:41:36.370 * MASTER <-> SLAVE sync: Loading DB in memory
+[23148] 06 Jan 09:41:36.371 * MASTER <-> SLAVE sync: Finished with success
+[23148] 06 Jan 09:44:03.442 # Connection with master lost.
+[23148] 06 Jan 09:44:03.442 * Caching the disconnected master state.
+[23148] 06 Jan 09:44:03.457 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:03.457 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:03.457 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:03.457 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:03.457 * Trying a partial resynchronization (request d151c8ecc18db4472658b83a8adb106580586fc1:1301).
+[23148] 06 Jan 09:44:03.457 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:03.457 * Discarding previously cached master state.
+[23148] 06 Jan 09:44:03.457 * Retrying with SYNC...
+[23148] 06 Jan 09:44:03.457 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:04.548 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:04.548 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:04.548 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:09.095 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:09.097 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:09.097 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:09.097 * Retrying with SYNC...
+[23148] 06 Jan 09:44:09.099 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:09.999 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:09.999 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:09.999 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:09.999 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:10.000 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:10.000 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:10.000 * Retrying with SYNC...
+[23148] 06 Jan 09:44:10.000 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:11.086 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:11.086 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:11.087 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:15.085 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:15.091 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:15.091 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:15.091 * Retrying with SYNC...
+[23148] 06 Jan 09:44:15.092 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:15.458 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:15.458 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:15.458 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:15.458 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:15.458 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:15.459 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:15.459 * Retrying with SYNC...
+[23148] 06 Jan 09:44:15.459 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:16.550 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:16.550 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:16.550 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:21.078 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:21.079 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:21.079 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:21.079 * Retrying with SYNC...
+[23148] 06 Jan 09:44:21.080 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:22.014 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:22.014 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:22.014 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:22.014 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:22.014 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:22.015 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:22.015 * Retrying with SYNC...
+[23148] 06 Jan 09:44:22.015 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:23.107 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:23.107 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:23.107 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:27.067 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:27.070 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:27.071 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:27.071 * Retrying with SYNC...
+[23148] 06 Jan 09:44:27.071 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:27.468 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:27.468 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:27.468 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:27.468 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:27.468 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:27.470 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:27.470 * Retrying with SYNC...
+[23148] 06 Jan 09:44:27.470 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:28.561 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:28.561 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:28.561 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:33.054 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:33.055 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:33.055 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:33.055 * Retrying with SYNC...
+[23148] 06 Jan 09:44:33.055 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:34.019 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:34.019 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:34.019 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:34.020 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:34.020 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:34.020 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:34.020 * Retrying with SYNC...
+[23148] 06 Jan 09:44:34.020 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:35.109 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:35.109 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:35.109 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:39.045 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:39.050 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:39.052 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:39.052 * Retrying with SYNC...
+[23148] 06 Jan 09:44:39.052 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:39.476 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:39.476 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:39.476 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:39.476 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:39.476 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:39.476 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:39.476 * Retrying with SYNC...
+[23148] 06 Jan 09:44:39.477 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:40.563 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:40.563 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:40.563 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:45.035 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:45.040 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:45.040 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:45.040 * Retrying with SYNC...
+[23148] 06 Jan 09:44:45.040 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:46.016 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:46.016 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:46.016 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:46.018 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:51.039 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:51.040 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:51.040 * Retrying with SYNC...
+[23148] 06 Jan 09:44:51.041 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:51.464 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:51.465 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:51.465 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:51.465 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:51.465 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:51.465 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:51.465 * Retrying with SYNC...
+[23148] 06 Jan 09:44:51.466 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:52.552 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:52.552 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:52.553 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:44:57.022 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:44:57.025 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:44:57.025 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:44:57.025 * Retrying with SYNC...
+[23148] 06 Jan 09:44:57.026 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:44:58.028 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:44:58.028 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:44:58.028 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:45:03.018 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:45:03.023 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:45:03.023 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:45:03.023 * Retrying with SYNC...
+[23148] 06 Jan 09:45:03.023 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:45:03.493 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:45:03.493 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:45:03.493 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:45:03.493 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:45:03.494 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:45:03.494 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:45:03.494 * Retrying with SYNC...
+[23148] 06 Jan 09:45:03.494 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:45:04.585 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:45:04.585 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:45:04.585 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:45:09.013 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:45:09.015 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:45:09.015 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:45:09.015 * Retrying with SYNC...
+[23148] 06 Jan 09:45:09.015 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:45:10.052 * Connecting to MASTER 127.0.0.1:6379
+[23148] 06 Jan 09:45:10.052 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:45:10.052 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:45:15.013 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:45:15.017 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:45:15.017 * Master does not support PSYNC or is in error state (reply: -ERR Can't SYNC while not connected with my master)
+[23148] 06 Jan 09:45:15.017 * Retrying with SYNC...
+[23148] 06 Jan 09:45:15.017 # MASTER aborted replication with an error: ERR Can't SYNC while not connected with my master
+[23148] 06 Jan 09:45:15.084 * SLAVE OF 127.0.0.1:6381 enabled (user request from 'id=3 addr=127.0.0.1:63265 fd=7 name=sentinel-aef775ed-cmd age=82 idle=0 flags=x db=0 sub=0 psub=0 multi=3 qbuf=135 qbuf-free=32633 obl=36 oll=0 omem=0 events=r cmd=exec')
+[23148] 06 Jan 09:45:15.085 # CONFIG REWRITE executed with success.
+[23148] 06 Jan 09:45:15.517 * Connecting to MASTER 127.0.0.1:6381
+[23148] 06 Jan 09:45:15.517 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 09:45:15.517 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 09:45:15.518 * Master replied to PING, replication can continue...
+[23148] 06 Jan 09:45:15.518 * Partial resynchronization not possible (no cached master)
+[23148] 06 Jan 09:45:15.532 * Full resync from master: 9fdd4c44159bde42faa6cd9d98cf9e99e7b04310:1
+[23148] 06 Jan 09:45:15.672 * MASTER <-> SLAVE sync: receiving 7522 bytes from master
+[23148] 06 Jan 09:45:15.676 * MASTER <-> SLAVE sync: Flushing old data
+[23148] 06 Jan 09:45:15.676 * MASTER <-> SLAVE sync: Loading DB in memory
+[23148] 06 Jan 09:45:15.676 * MASTER <-> SLAVE sync: Finished with success
+[23148] 06 Jan 10:43:28.351 # Connection with master lost.
+[23148] 06 Jan 10:43:28.351 * Caching the disconnected master state.
+[23148] 06 Jan 10:43:29.127 * Connecting to MASTER 127.0.0.1:6381
+[23148] 06 Jan 10:43:29.130 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 10:43:29.130 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 10:43:29.130 * Master replied to PING, replication can continue...
+[23148] 06 Jan 10:43:29.130 * Trying a partial resynchronization (request 9fdd4c44159bde42faa6cd9d98cf9e99e7b04310:782980).
+[23148] 06 Jan 10:43:29.130 * Successful partial resynchronization with master.
+[23148] 06 Jan 10:43:29.130 * MASTER <-> SLAVE sync: Master accepted a Partial Resynchronization.
+[23148] 06 Jan 14:01:21.224 # MASTER timeout: no data nor PING received...
+[23148] 06 Jan 14:01:21.225 # Connection with master lost.
+[23148] 06 Jan 14:01:21.225 * Caching the disconnected master state.
+[23148] 06 Jan 14:01:21.225 * Connecting to MASTER 127.0.0.1:6381
+[23148] 06 Jan 14:01:21.226 * MASTER <-> SLAVE sync started
+[23148] 06 Jan 14:01:21.227 * Non blocking connect for SYNC fired the event.
+[23148] 06 Jan 14:01:21.228 * Master replied to PING, replication can continue...
+[23148] 06 Jan 14:01:21.228 * Trying a partial resynchronization (request 9fdd4c44159bde42faa6cd9d98cf9e99e7b04310:1613268).
+[23148] 06 Jan 14:01:21.228 * Successful partial resynchronization with master.
+[23148] 06 Jan 14:01:21.228 * MASTER <-> SLAVE sync: Master accepted a Partial Resynchronization.

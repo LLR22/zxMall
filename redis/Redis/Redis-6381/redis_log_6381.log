@@ -1426,3 +1426,14 @@
 [23808] 06 Jan 09:45:15.986 * Full resync requested by slave 127.0.0.1:6379
 [23808] 06 Jan 09:45:15.986 * Starting BGSAVE for SYNC with target: disk
 [23808] 06 Jan 09:45:15.994 * Background saving started by pid 17968
+[23808] 06 Jan 09:45:16.108 # fork operation complete
+[23808] 06 Jan 09:45:16.108 * Background saving terminated with success
+[23808] 06 Jan 09:45:16.120 * Synchronization with slave 127.0.0.1:6379 succeeded
+[23808] 06 Jan 09:59:32.961 # Connection with slave 127.0.0.1:6379 lost.
+[23808] 06 Jan 10:43:28.350 # Disconnecting timedout slave: 127.0.0.1:6380
+[23808] 06 Jan 10:43:28.350 # Connection with slave 127.0.0.1:6380 lost.
+[23808] 06 Jan 10:43:29.130 * Slave 127.0.0.1:6380 asks for synchronization
+[23808] 06 Jan 10:43:29.130 * Partial resynchronization request from 127.0.0.1:6380 accepted. Sending 0 bytes of backlog starting from offset 782980.
+[23808] 06 Jan 14:01:21.227 # Connection with slave 127.0.0.1:6380 lost.
+[23808] 06 Jan 14:01:21.228 * Slave 127.0.0.1:6380 asks for synchronization
+[23808] 06 Jan 14:01:21.228 * Partial resynchronization request from 127.0.0.1:6380 accepted. Sending 0 bytes of backlog starting from offset 1613268.
