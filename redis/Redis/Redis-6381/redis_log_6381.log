@@ -1437,3 +1437,36 @@
 [23808] 06 Jan 14:01:21.227 # Connection with slave 127.0.0.1:6380 lost.
 [23808] 06 Jan 14:01:21.228 * Slave 127.0.0.1:6380 asks for synchronization
 [23808] 06 Jan 14:01:21.228 * Partial resynchronization request from 127.0.0.1:6380 accepted. Sending 0 bytes of backlog starting from offset 1613268.
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis 3.2.100 (00000000/0) 64 bit
+  .-`` .-```.  ```\/    _.,_ ''-._                                   
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6381
+ |    `-._   `._    /     _.-'    |     PID: 15676
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           http://redis.io        
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+[15676] 07 Jan 08:51:14.270 # Server started, Redis version 3.2.100
+[15676] 07 Jan 08:51:14.278 * DB loaded from disk: 0.008 seconds
+[15676] 07 Jan 08:51:14.278 * The server is now ready to accept connections on port 6381
+[15676] 07 Jan 08:51:14.516 * Slave 127.0.0.1:6380 asks for synchronization
+[15676] 07 Jan 08:51:14.516 * Full resync requested by slave 127.0.0.1:6380
+[15676] 07 Jan 08:51:14.516 * Starting BGSAVE for SYNC with target: disk
+[15676] 07 Jan 08:51:14.525 * Background saving started by pid 10668
+[15676] 07 Jan 08:51:14.608 # fork operation complete
+[15676] 07 Jan 08:51:14.623 * Background saving terminated with success
+[15676] 07 Jan 08:51:14.633 * Synchronization with slave 127.0.0.1:6380 succeeded
+[15676] 07 Jan 08:51:14.749 * Slave 127.0.0.1:6379 asks for synchronization
+[15676] 07 Jan 08:51:14.749 * Full resync requested by slave 127.0.0.1:6379
+[15676] 07 Jan 08:51:14.749 * Starting BGSAVE for SYNC with target: disk
+[15676] 07 Jan 08:51:14.757 * Background saving started by pid 11928
+[15676] 07 Jan 08:51:14.843 # fork operation complete
