@@ -1470,3 +1470,39 @@
 [15676] 07 Jan 08:51:14.749 * Starting BGSAVE for SYNC with target: disk
 [15676] 07 Jan 08:51:14.757 * Background saving started by pid 11928
 [15676] 07 Jan 08:51:14.843 # fork operation complete
+[15676] 07 Jan 08:51:14.850 * Background saving terminated with success
+[15676] 07 Jan 08:51:14.853 * Synchronization with slave 127.0.0.1:6379 succeeded
+[15676] 07 Jan 14:16:30.308 # Disconnecting timedout slave: 127.0.0.1:6380
+[15676] 07 Jan 14:16:30.343 # Connection with slave 127.0.0.1:6380 lost.
+[15676] 07 Jan 14:16:30.349 # Disconnecting timedout slave: 127.0.0.1:6379
+[15676] 07 Jan 14:16:30.349 # Connection with slave 127.0.0.1:6379 lost.
+[15676] 07 Jan 14:16:30.361 * Slave 127.0.0.1:6379 asks for synchronization
+[15676] 07 Jan 14:16:30.361 * Partial resynchronization request from 127.0.0.1:6379 accepted. Sending 0 bytes of backlog starting from offset 4406947.
+[15676] 07 Jan 14:16:32.277 * Slave 127.0.0.1:6380 asks for synchronization
+[15676] 07 Jan 14:16:32.277 * Partial resynchronization request from 127.0.0.1:6380 accepted. Sending 405 bytes of backlog starting from offset 4406947.
+[15676] 07 Jan 17:09:00.845 # Connection with slave 127.0.0.1:6380 lost.
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis 3.2.100 (00000000/0) 64 bit
+  .-`` .-```.  ```\/    _.,_ ''-._                                   
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6381
+ |    `-._   `._    /     _.-'    |     PID: 3044
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           http://redis.io        
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+[3044] 08 Jan 09:05:02.462 # Server started, Redis version 3.2.100
+[3044] 08 Jan 09:05:02.464 * DB loaded from disk: 0.002 seconds
+[3044] 08 Jan 09:05:02.465 * The server is now ready to accept connections on port 6381
+[3044] 08 Jan 09:05:02.736 * Slave 127.0.0.1:6380 asks for synchronization
+[3044] 08 Jan 09:05:02.736 * Full resync requested by slave 127.0.0.1:6380
+[3044] 08 Jan 09:05:02.736 * Starting BGSAVE for SYNC with target: disk
+[3044] 08 Jan 09:05:02.745 * Background saving started by pid 13856
